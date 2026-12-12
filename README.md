@@ -18,8 +18,6 @@
 
 **Result:** 200 rows x 5 columns (same size, as the raw data had no nulls or duplicates).
 
-## Files
-- `task_1.xlsx`: original dataset
-- `cleaned_data.xlsx`: cleaned data plus a Summary sheet with checks and change log
 
-**Author:** Your Name
+
+
